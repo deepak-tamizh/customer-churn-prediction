@@ -5,3 +5,4 @@ data/raw/*.csv
 .env
 mlflow.db
 mlruns/
+models/
