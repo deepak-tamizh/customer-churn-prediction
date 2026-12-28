@@ -44,10 +44,13 @@ graphene==3.4.3
 graphql-core==3.2.14
 graphql-relay==3.2.0
 h11==0.16.0
+httpcore==1.0.9
 httpcore2==2.18.2
+httpx==0.29.0
 httpx2==2.18.2
 huey==3.5.5
 idna==3.22
+iniconfig==2.3.1
 ipykernel==7.4.0
 ipython==9.19.1
 ipython_pygments_lexers==1.2.0
@@ -104,6 +107,7 @@ pandocfilters==1.5.1
 parso==0.8.8
 pillow==13.0.0
 platformdirs==4.16.0
+pluggy==1.7.0
 prettytable==3.19.0
 prometheus_client==0.27.0
 prompt_toolkit==3.0.53
@@ -119,6 +123,7 @@ pydantic==2.14.4
 pydantic_core==2.50.5
 Pygments==2.21.1
 pyparsing==3.3.4
+pytest==9.2.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.5
 python-json-logger==4.2.0
